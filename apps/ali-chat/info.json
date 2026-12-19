@@ -3,14 +3,16 @@
   "package": "com.alichat.app",
   "version": "0.3.14",
   "code": 18,
-  "url": "https://ali-chat.pay-alihashem.workers.dev/ali-chat.apk",
+  "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/Ali-Chat-0.3.14.apk",
   "description": "تطبيق مراسلة خاص",
   "developer": "علي هاشم",
   "icon": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/icon.png",
   "minSdk": 26,
   "update": {
     "type": "json",
-    "endpoint": "https://ali-chat.pay-alihashem.workers.dev/version.json"
+    "endpoint": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/version.json"
   },
-  "hosting": "external"
+  "size": 4608998,
+  "hosting": "github",
+  "sha256": "3951373db1f943959cb7496db11503d857a8e7eb6ffde9b091043743bc5bf24f"
 }
