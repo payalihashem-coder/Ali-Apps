@@ -1,0 +1,13 @@
+{
+  "name": "Ali Store",
+  "package": "app.raff.catalog",
+  "version": "0.4",
+  "code": 8,
+  "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-store/ali-store.apk",
+  "size": 156477,
+  "description": "متجر تطبيقات علي",
+  "developer": "علي هاشم",
+  "minSdk": 26,
+  "hosting": "github",
+  "sha256": "b51aee598895d0eebe1fd431447d263bc90c70114dc82221b25855496a499a7e"
+}

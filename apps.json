@@ -1,0 +1,56 @@
+[
+  {
+    "name": "نزّل",
+    "package": "iq.ali.nazzil",
+    "version": "0.1",
+    "code": 8,
+    "url": "https://github.com/payalihashem-coder/Ali-Apps/releases/download/Nazzil-b8/Nazzil-0.1-b8.apk",
+    "size": 32819434,
+    "description": "تنزيل مقاطع الفيديو",
+    "developer": "علي هاشم",
+    "icon": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/nazzil/icon.png",
+    "minSdk": 29,
+    "update": {
+      "type": "github-nazzil",
+      "endpoint": "https://api.github.com/repos/payalihashem-coder/Ali-Apps/releases?per_page=100"
+    }
+  },
+  {
+    "name": "Ali Chat",
+    "package": "com.alichat.app",
+    "version": "0.3.14",
+    "code": 18,
+    "url": "https://ali-chat.pay-alihashem.workers.dev/ali-chat.apk",
+    "description": "تطبيق مراسلة خاص",
+    "developer": "علي هاشم",
+    "icon": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/icon.png",
+    "minSdk": 26,
+    "update": {
+      "type": "json",
+      "endpoint": "https://ali-chat.pay-alihashem.workers.dev/version.json"
+    }
+  },
+  {
+    "name": "مساري",
+    "package": "app.masari.personal.local",
+    "version": "0.5.1.x (9)",
+    "code": 9,
+    "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/masari/masari.apk",
+    "size": 7754427,
+    "description": "متابعة العادات والأهداف الشخصية",
+    "developer": "علي هاشم",
+    "icon": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/masari/icon.png",
+    "minSdk": 26
+  },
+  {
+    "name": "Ali Store",
+    "package": "app.raff.catalog",
+    "version": "0.4",
+    "code": 8,
+    "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-store/ali-store.apk",
+    "size": 156477,
+    "description": "متجر تطبيقات علي",
+    "developer": "علي هاشم",
+    "minSdk": 26
+  }
+]
