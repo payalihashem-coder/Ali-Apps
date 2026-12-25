@@ -18,9 +18,9 @@
   {
     "name": "Ali Chat",
     "package": "com.alichat.app",
-    "version": "0.3.14",
-    "code": 18,
-    "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/Ali-Chat-0.3.14.apk",
+    "version": "0.3.15-beta.1",
+    "code": 19,
+    "url": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/Ali-Chat-0.3.15-beta.1.apk",
     "description": "تطبيق مراسلة خاص",
     "developer": "علي هاشم",
     "icon": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/icon.png",
@@ -29,7 +29,7 @@
       "type": "json",
       "endpoint": "https://raw.githubusercontent.com/payalihashem-coder/Ali-Apps/main/apps/ali-chat/version.json"
     },
-    "size": 4608998
+    "size": 4613974
   },
   {
     "name": "مساري",
